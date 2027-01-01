@@ -1,5 +1,7 @@
 # Learning Under Transformation
 
+[![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
+
 ## Introduction
 AI models learn patterns from data and use them to make predictions on examples they have not seen before. However high accuracy on familiar data does not guarantee that a model has learned reliable, generalizable representations. And in practice, inputs can differ from the training examples because of changes in lighting, orientation, noise, or other conditions. Even small, deliberately constructed perturbations can cause a neural network to misclassify an image that looks nearly identical to the original.
 
@@ -97,6 +99,14 @@ To access and preserve these results:
 5. For the experimental data used in this report, refer to the repository's results/ directory, which contains selected CSV summaries, training histories, predictions, and figures.
 
 The notebooks do not automatically package their results into ZIP archives. Model checkpoints and other generated files remain available through the corresponding saved Kaggle outputs, provided those outputs were preserved. The public repository contains selected experimental data rather than the complete model checkpoints.
+
+# Licensing 
+
+This project's source code is licensed under the MIT License.
+See [LICENSE](LICENSE) for details.
+
+Third-party datasets and dependencies remain subject to their
+respective licensing terms.
 
 ## References
 
